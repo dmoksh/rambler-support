@@ -1,0 +1,259 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Rambler support</title>
+<meta name="description" content="Getting started with Rambler, answers to common questions about keys, sync, long recordings, Reminders and Calendar, and how to report a problem.">
+<meta name="color-scheme" content="light dark">
+<meta name="theme-color" content="#FAF7F0" media="(prefers-color-scheme: light)">
+<meta name="theme-color" content="#16140F" media="(prefers-color-scheme: dark)">
+<link rel="icon" type="image/png" sizes="32x32" href="favicon-32.png">
+<link rel="apple-touch-icon" href="apple-touch-icon.png">
+<link rel="stylesheet" href="style.css">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Rambler">
+<meta property="og:title" content="Rambler support">
+<meta property="og:description" content="Getting started with Rambler, answers to common questions, and how to reach the developer.">
+<meta property="og:image" content="og-image.png">
+<meta property="og:image:alt" content="The Rambler canary on a wire, singing, beside the words Collect your thoughts.">
+</head>
+<body>
+<a class="skip" href="#main">Skip to the content</a>
+
+<header class="wrap masthead">
+  <a class="brand" href="./">
+    <picture>
+      <source srcset="images/icon-dark.webp" media="(prefers-color-scheme: dark)">
+      <img src="images/icon-light.webp" width="34" height="34" alt="">
+    </picture>
+    <span>Rambler</span>
+  </a>
+  <nav aria-label="Site">
+    <ul>
+      <li><a href="support.html" aria-current="page">Support</a></li>
+      <li><a href="privacy-policy.html">Privacy</a></li>
+    </ul>
+  </nav>
+</header>
+
+<main id="main" class="wrap with-contents">
+
+<div class="doc-head">
+  <h1>Support</h1>
+  <p class="lead">How to get going, answers to the questions people ask, and how to reach the developer when something isn't right.</p>
+
+</div>
+
+<nav class="contents" aria-labelledby="contents-title">
+    <h2 id="contents-title">On this page</h2>
+    <ul>
+      <li><a href="#start">Getting started</a></li>
+      <li><a href="#keys">Keys and what they cost</a></li>
+      <li><a href="#data">Your memos and sync</a></li>
+      <li><a href="#transcribing">Stuck on Transcribing</a></li>
+      <li><a href="#not-filed">Not filed yet</a></li>
+      <li><a href="#long">Long recordings</a></li>
+      <li><a href="#interrupted">If the app closes mid&#8209;recording</a></li>
+      <li><a href="#speakers">Speakers</a></li>
+      <li><a href="#language">Changing the language</a></li>
+      <li><a href="#reminders">Reminders and Calendar</a></li>
+      <li><a href="#shortcuts">Action button, Siri, Control Center</a></li>
+      <li><a href="#text-size">Larger text</a></li>
+      <li><a href="#reports">Sending a report</a></li>
+      <li><a href="#delete">Deleting things</a></li>
+      <li><a href="#contact">Report a problem</a></li>
+    </ul>
+  </nav>
+
+<div class="doc">
+
+<section id="start" aria-labelledby="start-title">
+  <h2 id="start-title">Getting started</h2>
+  <ol class="getting-started">
+    <li><p><strong>Open Rambler and allow the microphone.</strong> Location is optional: it notes where each memo was made.</p></li>
+    <li><p><strong>Tap the yellow key on the Record tab and talk.</strong> Tap it again to save. The memo appears under the key, then in Memos.</p></li>
+    <li><p><strong>Read it back.</strong> With nothing set up, Rambler transcribes on your iPhone or iPad. The first time you use a language, iOS may download it.</p></li>
+    <li><p><strong>Add keys when you want more.</strong> Open Settings with the gear at the top of the Record screen. A Whisper key makes transcripts more accurate; a Claude key gives every memo a title, a summary and its to-dos.</p></li>
+  </ol>
+</section>
+
+<section id="keys" aria-labelledby="keys-title">
+  <h2 id="keys-title">Keys and what they cost</h2>
+
+  <h3>Do I need the keys?</h3>
+  <p>No. Rambler records, transcribes and searches with nothing set up, free. The keys add things: a <strong>Whisper key</strong> (from OpenAI) gives more accurate transcripts and tells speakers apart. A <strong>Claude key</strong> (from Anthropic) titles and files each memo, finds its to-dos, answers questions in Search and writes the weekly digest. Without a Claude key, a memo is named after its first words.</p>
+
+  <h3>What do they cost?</h3>
+  <p>Rambler itself is free, with no account and no subscription. A key is your own account with OpenAI or Anthropic, and you pay them directly for what you use. Rambler takes nothing. Settings shows the current price of Whisper per 10 minutes of audio, for the model that will really be used. For Claude, the model you pick in Settings sets the cost. Both companies show your usage in their consoles.</p>
+
+  <h3>How do I get a Whisper (OpenAI) key?</h3>
+  <ol>
+    <li>Go to platform.openai.com and sign in, or create an account. This is OpenAI's developer platform; a ChatGPT subscription doesn't include it.</li>
+    <li>Under Billing, add a payment method or buy some credit.</li>
+    <li>Open API keys, choose Create new secret key, and copy the key. OpenAI shows it only once.</li>
+    <li>In Rambler, open Settings, paste the key under <strong>Whisper key (OpenAI)</strong> and tap <strong>Check key</strong>.</li>
+  </ol>
+
+  <h3>How do I get a Claude (Anthropic) key?</h3>
+  <ol>
+    <li>Go to platform.claude.com, the Claude Console, and sign in or create an account. A Claude.ai subscription doesn't include it.</li>
+    <li>Under Billing, buy some credit.</li>
+    <li>Open API keys, choose Create key, and copy the key.</li>
+    <li>In Rambler, open Settings, paste the key under <strong>Claude key (Anthropic)</strong> and tap <strong>Check key</strong>.</li>
+  </ol>
+
+  <h3>Where is my key kept?</h3>
+  <p>In the Keychain of the device you typed it into, and nowhere else. It isn't synced to your other devices, so add it on your iPad as well as your iPhone if you want it there. Rambler sends a key only to the company it belongs to. To remove one, clear its field in Settings.</p>
+</section>
+
+<section id="data" aria-labelledby="data-title">
+  <h2 id="data-title">Your memos and sync</h2>
+  <h3>Where are my memos?</h3>
+  <p>On your device, and in your own iCloud if your device is signed in to it. The developer has no server and can't see them. Recordings, transcripts, titles, summaries and to-dos all sync.</p>
+  <h3>How does sync work?</h3>
+  <p>Through iCloud, between your devices signed in to the same Apple Account. Settings shows <strong>iCloud sync</strong> as On, or Unavailable if the device isn't signed in to iCloud. A long recording can take a while to reach your other devices. Keys and settings don't sync: each device keeps its own.</p>
+</section>
+
+<section id="transcribing" aria-labelledby="transcribing-title">
+  <h2 id="transcribing-title">A memo says “Transcribing” for a long time</h2>
+  <p>With Whisper, the recording is sent to OpenAI in the background, so it carries on even if you leave the app. A few things make it wait:</p>
+  <ul>
+    <li><strong>You're offline.</strong> It waits for a connection, for up to a week, and goes as soon as there is one.</li>
+    <li><strong>The recording is long.</strong> Telling speakers apart in a long conversation can take OpenAI several minutes.</li>
+    <li><strong>The request has stalled.</strong> While you're online, Rambler gives up on an answer that's overdue, tries once more, and then transcribes on the device instead.</li>
+  </ul>
+  <p>You don't have to wait for that: after a couple of minutes, <strong>Retry transcription</strong> appears on the memo. If a memo says <strong>Couldn't transcribe</strong>, open it and tap <strong>Try again</strong>; the Activity at the bottom of the memo says what went wrong.</p>
+</section>
+
+<section id="not-filed" aria-labelledby="not-filed-title">
+  <h2 id="not-filed-title">“Not filed yet” and “File it again”</h2>
+  <p><strong>Not filed yet</strong> means the memo was transcribed but Claude couldn't file it: you were offline, the key was wrong, or the account had run out of credit. The recording and the transcript are safe. Open the memo, tap the <strong>More</strong> button (the three dots) and choose <strong>File it</strong>.</p>
+  <p><strong>File it again</strong> asks Claude to title and file a memo afresh, for instance after you've changed the Claude model. To-dos that come back worded the same keep their ticks and their place in Reminders. If <strong>Organize automatically</strong> is off in Settings, memos wait for you to choose File it.</p>
+  <p>A memo transcribed on the device can be sent to Whisper later: <strong>More</strong>, then <strong>Transcribe again with Whisper</strong>, once you have a Whisper key.</p>
+</section>
+
+<section id="long" aria-labelledby="long-title">
+  <h2 id="long-title">Long recordings</h2>
+  <p>Record for as long as you like, up to four hours. Every hour, Rambler saves what you have as a memo and carries on in the next one without a gap, so a two-and-a-half-hour lecture becomes three memos. The clock on screen keeps counting across the parts, and each memo says when the recording carries on in the next.</p>
+  <p>At four hours the recording stops by itself. Five minutes before, the Record screen shows <strong>Stops in</strong> with a countdown. Start a new recording to carry on.</p>
+</section>
+
+<section id="interrupted" aria-labelledby="interrupted-title">
+  <h2 id="interrupted-title">If the app closes or the phone dies mid-recording</h2>
+  <p>Rambler writes the recording to storage as you talk, in a form that can be read up to the moment it stopped. If the app is closed, crashes, or the phone shuts down, the next time you open Rambler what was recorded becomes a memo and is transcribed as usual.</p>
+  <p>A phone call or an alarm pauses the recording, and it picks up again when iOS hands the microphone back. If iOS ends the recording instead, what you have is saved as a memo.</p>
+</section>
+
+<section id="speakers" aria-labelledby="speakers-title">
+  <h2 id="speakers-title">Speakers</h2>
+  <p>With a Whisper key, <strong>Detect speakers</strong> is on in Settings unless you turn it off. A recording with more than one voice is then written out by speaker: Speaker A, Speaker B, and so on. They're letters, not names. Transcription on the device doesn't tell speakers apart. A long conversation is folded behind <strong>Show more</strong>.</p>
+</section>
+
+<section id="language" aria-labelledby="language-title">
+  <h2 id="language-title">Changing the language</h2>
+  <p>In Settings, under <strong>Transcribe with</strong>, tap <strong>Language</strong>. <strong>Any language</strong> lets Whisper work out the language by itself; on the device it uses your iPhone's language, so pick the one you'll speak if it's different. A language for on-device transcription is downloaded the first time it's used.</p>
+  <p>To change it just for now, tap the line under the record key (it reads something like “On this iPhone · Any language”). That choice lasts until you leave the app; Settings holds the default, which Siri and the Action button use.</p>
+</section>
+
+<section id="reminders" aria-labelledby="reminders-title">
+  <h2 id="reminders-title">Reminders and Calendar</h2>
+  <p>To-dos come from Claude, so this needs a Claude key.</p>
+  <ul>
+    <li><strong>Every to-do, by itself:</strong> in Settings, under <strong>Reminders and Calendar</strong>, turn on <strong>Add to-dos to Reminders</strong>. They go to your default list.</li>
+    <li><strong>Dated to-dos on your calendar:</strong> turn on <strong>Add dated to-dos to Calendar</strong>. They go to your default calendar.</li>
+    <li><strong>One at a time:</strong> in a memo, press and hold a to-do, or use the buttons under the to-dos.</li>
+  </ul>
+  <p>Tick a to-do off in Rambler or in Reminders and the other follows. Calendar is different: Rambler can add events but can't read your calendar, so changes made there stay there.</p>
+  <p>iOS asks for access the first time. If you said no, allow it in the Settings app, under Apps, then Rambler.</p>
+</section>
+
+<section id="shortcuts" aria-labelledby="shortcuts-title">
+  <h2 id="shortcuts-title">Action button, Siri and Control Center</h2>
+  <ul>
+    <li><strong>Action button:</strong> in the Settings app, go to Action Button, choose Shortcut, then Record Memo. Press to start, again to save.</li>
+    <li><strong>Siri:</strong> say “Record a memo in Rambler”. Saying it again stops and saves.</li>
+    <li><strong>Control Center and the Lock Screen:</strong> edit Control Center or your Lock Screen, add a control, and choose Record Memo from Rambler.</li>
+  </ul>
+  <p>Starting opens Rambler, because iOS only lets an open app turn on the microphone. Stopping with Siri or the Action button works without opening it. While you record, the Live Activity on the Lock Screen and in the Dynamic Island lets you pause, resume and stop.</p>
+</section>
+
+<section id="text-size" aria-labelledby="text-size-title">
+  <h2 id="text-size-title">Larger text</h2>
+  <p>Rambler follows the text size you set for your iPhone or iPad, all the way to the largest accessibility sizes. Set it in the Settings app under Display &amp; Brightness, Text Size, or under Accessibility, Display &amp; Text Size, Larger Text. Rambler also follows Light and Dark appearance, Reduce Motion and VoiceOver.</p>
+</section>
+
+<section id="reports" aria-labelledby="reports-title">
+  <h2 id="reports-title">Sending a report</h2>
+  <p><strong>After a crash or a freeze:</strong> iOS hands Rambler a report the next time it opens, and Rambler keeps it on your device. In Settings, under <strong>Diagnostics</strong>, tap <strong>Share reports</strong> and send them by Mail or save them to Files. Reports describe the app's code at the moment it failed, not your memos.</p>
+  <p><strong>About one memo:</strong> open it and scroll to the bottom. <strong>Activity</strong> lists every step Rambler took with it and any error. Press on the text to select it, copy it, and paste it into your email.</p>
+  <p>The version and build number are at the bottom of Settings, under <strong>Version</strong>.</p>
+</section>
+
+<section id="delete" aria-labelledby="delete-title">
+  <h2 id="delete-title">Deleting things</h2>
+  <ul>
+    <li><strong>A memo:</strong> swipe left on it in Memos, or open it and choose <strong>More</strong>, then <strong>Delete memo</strong>. It goes from all your devices and from iCloud. Reminders and calendar events made from it stay until you delete them there.</li>
+    <li><strong>A key:</strong> clear its field in Settings.</li>
+    <li><strong>Crash reports:</strong> Settings, Diagnostics, <strong>Delete reports</strong>.</li>
+    <li><strong>Everything on one device:</strong> remove the app. Your memos stay in iCloud for your other devices; delete them in the app first if you want them gone everywhere.</li>
+  </ul>
+  <p>The <a href="privacy-policy.html">privacy policy</a> has the details.</p>
+</section>
+
+<section id="contact" aria-labelledby="contact-title">
+  <h2 id="contact-title">Report a problem</h2>
+  <p>Write to the developer. It helps to include:</p>
+  <ul>
+    <li>What you did, what you expected, and what happened instead.</li>
+    <li>The version from the bottom of Settings, and your device and iOS version.</li>
+    <li>For a memo that went wrong, its Activity. For a crash, the reports from Settings, Diagnostics.</li>
+    <li>A screenshot or a screen recording, if it shows the problem.</li>
+  </ul>
+  <p>Please don't send recordings or transcripts you'd rather keep private; the Activity log doesn't contain what you said.</p>
+  <div class="contact-card">
+    <p class="address">npat.app.support@gmail.com</p>
+    <div class="actions">
+      <a class="sticker primary" href="mailto:npat.app.support@gmail.com?subject=Rambler%20support">Email support</a>
+    </div>
+  </div>
+</section>
+
+</div>
+</main>
+
+<footer class="wrap foot">
+<div class="stage" aria-hidden="true">
+<svg width="100" height="104" viewBox="0 0 200 208" focusable="false">
+<g class="bird at-rest">
+<g class="cut">
+<ellipse cx="100" cy="76" rx="32" ry="32"/><ellipse cx="100" cy="137" rx="37" ry="51"/><ellipse cx="0" cy="-9" rx="4.5" ry="10" transform="translate(100 49) rotate(-28)"/><ellipse cx="0" cy="-9" rx="4.5" ry="10" transform="translate(100 49) rotate(0)"/><ellipse cx="0" cy="-9" rx="4.5" ry="10" transform="translate(100 49) rotate(28)"/><ellipse cx="0" cy="0" rx="12" ry="32" transform="translate(62 140) rotate(-10)"/><ellipse cx="0" cy="0" rx="12" ry="32" transform="translate(138 140) rotate(10)"/>
+</g>
+<path class="cut-feet" d="M88 186V194 M88 194L81 197 M88 194L88 198 M88 194L95 197 M112 186V194 M112 194L105 197 M112 194L112 198 M112 194L119 197"/>
+<path class="feet" d="M88 186V194 M88 194L81 197 M88 194L88 198 M88 194L95 197 M112 186V194 M112 194L105 197 M112 194L112 198 M112 194L119 197"/>
+<ellipse class="wing part" cx="0" cy="0" rx="12" ry="32" transform="translate(62 140) rotate(-10)"/><ellipse class="wing part" cx="0" cy="0" rx="12" ry="32" transform="translate(138 140) rotate(10)"/>
+<g class="wing part-thin"><ellipse cx="0" cy="-9" rx="4.5" ry="10" transform="translate(100 49) rotate(-28)"/><ellipse cx="0" cy="-9" rx="4.5" ry="10" transform="translate(100 49) rotate(0)"/><ellipse cx="0" cy="-9" rx="4.5" ry="10" transform="translate(100 49) rotate(28)"/></g>
+<g class="outline"><ellipse cx="100" cy="76" rx="32" ry="32"/><ellipse cx="100" cy="137" rx="37" ry="51"/></g>
+<g class="body"><ellipse cx="100" cy="76" rx="32" ry="32"/><ellipse cx="100" cy="137" rx="37" ry="51"/></g>
+<ellipse class="breast" cx="100" cy="148" rx="22" ry="26"/>
+<g class="eye-open"><circle class="ink" cx="88" cy="76" r="6"/><circle class="glint" cx="86.5" cy="74" r="2"/><circle class="ink" cx="112" cy="76" r="6"/><circle class="glint" cx="110.5" cy="74" r="2"/></g><path class="eye-shut" d="M93.64 75.05A6 6 0 0 1 82.36 75.05 M117.64 75.05A6 6 0 0 1 106.36 75.05"/>
+<polygon class="beak" points="95,92 105,92 100,99"/>
+<polygon class="beak" points="92,84 108,84 100,97"/>
+
+</g>
+</svg>
+</div>
+  <div class="foot-grid">
+    <div>
+      <p class="name">Rambler</p>
+      <p>Collect your thoughts.</p>
+    </div>
+    <ul>
+      <li><a href="./">About Rambler</a></li>
+      <li><a href="privacy-policy.html">Privacy policy</a></li>
+      <li><a href="mailto:npat.app.support@gmail.com">npat.app.support@gmail.com</a></li>
+    </ul>
+  </div>
+</footer>
+</body>
+</html>

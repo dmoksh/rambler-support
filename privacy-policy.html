@@ -1,0 +1,207 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Rambler privacy policy</title>
+<meta name="description" content="What Rambler does with your recordings and memos: what stays on your device and in your iCloud, and what goes to OpenAI or Anthropic when you add your own keys.">
+<meta name="color-scheme" content="light dark">
+<meta name="theme-color" content="#FAF7F0" media="(prefers-color-scheme: light)">
+<meta name="theme-color" content="#16140F" media="(prefers-color-scheme: dark)">
+<link rel="icon" type="image/png" sizes="32x32" href="favicon-32.png">
+<link rel="apple-touch-icon" href="apple-touch-icon.png">
+<link rel="stylesheet" href="style.css">
+<meta property="og:type" content="article">
+<meta property="og:site_name" content="Rambler">
+<meta property="og:title" content="Rambler privacy policy">
+<meta property="og:description" content="Your memos stay on your devices and in your own iCloud. With your own keys, Rambler sends what each service needs to that service, and nowhere else.">
+<meta property="og:image" content="og-image.png">
+<meta property="og:image:alt" content="The Rambler canary on a wire, singing, beside the words Collect your thoughts.">
+</head>
+<body>
+<a class="skip" href="#main">Skip to the content</a>
+
+<header class="wrap masthead">
+  <a class="brand" href="./">
+    <picture>
+      <source srcset="images/icon-dark.webp" media="(prefers-color-scheme: dark)">
+      <img src="images/icon-light.webp" width="34" height="34" alt="">
+    </picture>
+    <span>Rambler</span>
+  </a>
+  <nav aria-label="Site">
+    <ul>
+      <li><a href="support.html">Support</a></li>
+      <li><a href="privacy-policy.html" aria-current="page">Privacy</a></li>
+    </ul>
+  </nav>
+</header>
+
+<main id="main" class="wrap">
+
+<div class="doc-head">
+  <h1>Privacy policy</h1>
+  <p class="dated">Effective December 1, 2026</p>
+  <p class="lead">This policy covers Rambler, the voice memo app for iPhone and iPad. In short: your memos stay on your devices and in your own iCloud, and the developer receives none of them. If you add your own OpenAI or Anthropic key, Rambler sends what each service needs to that service, under your own account with it, and nowhere else.</p>
+</div>
+
+<div class="doc">
+
+<section id="summary" aria-labelledby="summary-title">
+  <h2 id="summary-title">At a glance</h2>
+  <div class="sheet">
+    <div class="row">
+      <h3>The developer</h3>
+      <div class="what"><p>Collects nothing. There is no account, no server, no advertising, no analytics and no tracking.</p></div>
+    </div>
+    <div class="row">
+      <h3>Your device and iCloud</h3>
+      <div class="what"><p>Hold your recordings, transcripts and everything made from them. iCloud sync uses your own private iCloud database.</p></div>
+    </div>
+    <div class="row">
+      <h3>OpenAI</h3>
+      <div class="what"><p>Only with your own OpenAI key and Whisper chosen: receives the audio of each recording, to transcribe it.</p></div>
+    </div>
+    <div class="row">
+      <h3>Anthropic</h3>
+      <div class="what"><p>Only with your own Anthropic key: receives transcripts and memo details as text, to file memos, answer your questions and write your digest.</p></div>
+    </div>
+  </div>
+</section>
+
+<section id="developer" aria-labelledby="developer-title">
+  <h2 id="developer-title">What the developer collects</h2>
+  <p>Nothing. Rambler has no sign-in and no account. It shows no ads and contains no analytics, advertising or tracking code, and no third-party libraries of any kind. The developer runs no server, and Rambler never sends your recordings, memos or anything about how you use the app to the developer.</p>
+  <p>Separately from Rambler, iOS has its own setting, <strong>Share With App Developers</strong> (in the Settings app, under Privacy &amp; Security, Analytics &amp; Improvements). If you turn it on, Apple may share crash reports and usage statistics about Rambler with the developer. That is Apple's feature, under your control and under <a href="https://www.apple.com/legal/privacy/">Apple's privacy policy</a>.</p>
+</section>
+
+<section id="stored" aria-labelledby="stored-title">
+  <h2 id="stored-title">What Rambler keeps, and where</h2>
+  <p>For each memo, Rambler keeps the recording, its transcript (with who spoke when, if speakers were detected), the title, category and summary, the to-dos with any day and time, where it was recorded (see <a href="#location">Location</a>), the language you chose for it, and a short activity log of the steps the app took with it and any errors.</p>
+  <p>All of this is stored in the app on your device. If your device is signed in to iCloud, it also syncs through your own <strong>private iCloud database</strong> (Apple's CloudKit) to your other devices signed in to the same Apple Account. The developer has no access to your private iCloud database. iCloud is provided by Apple under <a href="https://www.apple.com/legal/privacy/">Apple's privacy policy</a>.</p>
+  <p>Your settings, the last weekly digest, a running total of what your keys have cost, and crash reports stay on the device and do not sync. As with any app, what Rambler stores on the device is included in your device's backups, except the keys (see below).</p>
+</section>
+
+<section id="keys" aria-labelledby="keys-title">
+  <h2 id="keys-title">Your API keys</h2>
+  <p>The OpenAI and Anthropic keys you enter are stored in the device's Keychain, available on that device only. They are not synced through iCloud Keychain and are not carried to another device by a backup or a transfer. Rambler sends each key only to the company it belongs to, with your requests and when you tap Check key.</p>
+  <p>Clearing a key's field in Settings deletes it. If you remove the app, iOS may keep its Keychain items; Rambler deletes any leftover keys the first time a fresh installation opens.</p>
+</section>
+
+<section id="transcription" aria-labelledby="transcription-title">
+  <h2 id="transcription-title">Transcription</h2>
+  <h3>On your device</h3>
+  <p>Without an OpenAI key, or when you choose to transcribe on the device, Rambler uses Apple's on-device speech recognition. Your recording is not sent anywhere for this. The first time a language is used, iOS may download that language's speech model from Apple; no recording is sent to do so.</p>
+  <h3>With your OpenAI key (Whisper)</h3>
+  <p>When you have added your own OpenAI key and Whisper is the chosen engine, Rambler uploads the audio of each recording to OpenAI's transcription service, with the name of the transcription model and, if you picked one, the language. OpenAI returns the text, and with Detect speakers on, the text divided by speaker; Rambler stores the result with the memo. The upload is made under your OpenAI account, and what OpenAI does with it is governed by OpenAI's terms and policies:</p>
+  <ul>
+    <li><a href="https://openai.com/policies/privacy-policy/">OpenAI privacy policy</a></li>
+    <li><a href="https://openai.com/policies/services-agreement/">OpenAI services agreement</a></li>
+  </ul>
+</section>
+
+<section id="claude" aria-labelledby="claude-title">
+  <h2 id="claude-title">Organizing with Claude</h2>
+  <p>When you have added your own Anthropic key, Rambler sends text, never audio, to Anthropic's Claude service in three cases:</p>
+  <ul>
+    <li><strong>Filing a memo</strong> (automatically after transcription while Organize automatically is on, or when you choose File it): the transcript, labelled by speaker when there was more than one; the date and time it was recorded and your time zone; and the name of the place it was recorded, if one was noted. Claude returns the title, category, summary and to-dos.</li>
+    <li><strong>The weekly digest</strong> (when you ask for it): for each memo from the last seven days, its category, title, date and time, summary (or, for a memo without one, the first 200 characters of its transcript) and open to-dos.</li>
+    <li><strong>A question in Search</strong> (when you ask one and press Search): your question; today's date, time and time zone; an index of up to 400 of your memos, each with its date and time, length, category, title, summary and open to-dos; and the transcripts of some of them, whole or in excerpts, up to about 60,000 characters in all.</li>
+  </ul>
+  <p>Coordinates are never sent to Anthropic. These requests are made under your Anthropic account, and what Anthropic does with them is governed by Anthropic's terms and policies:</p>
+  <ul>
+    <li><a href="https://www.anthropic.com/legal/privacy">Anthropic privacy policy</a></li>
+    <li><a href="https://www.anthropic.com/legal/commercial-terms">Anthropic commercial terms of service</a></li>
+  </ul>
+</section>
+
+<section id="permissions" aria-labelledby="permissions-title">
+  <h2 id="permissions-title">Permissions</h2>
+
+  <h3>Microphone</h3>
+  <p>Rambler records only after you start a recording yourself, for example with the record key, Siri, the Action button or the Record Memo control. It keeps recording in the background until you stop it or it reaches four hours, while iOS shows its recording indicator and Rambler shows a Live Activity on the Lock Screen and in the Dynamic Island. The recording is written to the app's storage as it is made, so it survives the app closing, and is then kept with the memo.</p>
+
+  <h3 id="location">Location (optional, while using the app)</h3>
+  <p>If you allow it, when a recording is saved Rambler asks iOS for your location, to an accuracy of about 100 metres, and asks Apple's maps service for the name of the place (usually the town or city). Both the coordinates and the place name are stored with the memo and sync with it. The place name is shown on the memo and, with an Anthropic key, sent to Anthropic as described above. Looking up the place name sends the coordinates to Apple, under <a href="https://www.apple.com/legal/privacy/">Apple's privacy policy</a>. Without this permission, memos have no location.</p>
+
+  <h3>Reminders (optional, full access)</h3>
+  <p>If you turn on Add to-dos to Reminders, or add a to-do by hand, Rambler adds it as a reminder in your default list, with a note naming the memo it came from. Rambler reads your reminders on the device to find the ones it added, so it doesn't add the same to-do twice and can keep "done" the same in both places. Rambler sends nothing from Reminders to anyone.</p>
+
+  <h3>Calendar (optional, add-only access)</h3>
+  <p>If you turn on Add dated to-dos to Calendar, or add one by hand, Rambler adds it as an event in your default calendar, with a note naming the memo. With add-only access Rambler cannot read your calendar, and it sends nothing about it to anyone.</p>
+</section>
+
+<section id="diagnostics" aria-labelledby="diagnostics-title">
+  <h2 id="diagnostics-title">Diagnostics</h2>
+  <p>iOS gives Rambler reports of crashes, hangs and similar problems the next time it opens. Rambler keeps them on the device and lists them in Settings, under Diagnostics. They describe the state of the app's code when the problem happened, along with the device model and system version, and contain none of your memos. They leave the device only if you share them yourself, with Share reports.</p>
+</section>
+
+<section id="sharing" aria-labelledby="sharing-title">
+  <h2 id="sharing-title">When you share</h2>
+  <p>If you use Share on a memo, it goes wherever you send it, such as Notes, Mail or Messages. Rambler doesn't share anything on its own.</p>
+</section>
+
+<section id="deleting" aria-labelledby="deleting-title">
+  <h2 id="deleting-title">Deleting your data</h2>
+  <ul>
+    <li><strong>A memo:</strong> swipe left on it, or open it and choose More, then Delete memo. It is deleted from the device and, if iCloud sync is on, from your private iCloud database and your other devices. Reminders and calendar events made from it stay until you delete them in those apps.</li>
+    <li><strong>Your keys:</strong> clear the key's field in Settings.</li>
+    <li><strong>Crash reports:</strong> Settings, Diagnostics, Delete reports.</li>
+    <li><strong>Everything on a device:</strong> removing the app deletes what it stored on that device. It does not delete memos from iCloud, which remain for your other devices; to remove them from iCloud, delete them in the app first while iCloud sync is on.</li>
+    <li><strong>Data sent to OpenAI or Anthropic:</strong> this is held under your own account with them, according to their policies linked above.</li>
+  </ul>
+</section>
+
+<section id="children" aria-labelledby="children-title">
+  <h2 id="children-title">Children</h2>
+  <p>Rambler is not directed at children. The developer collects no information from anyone, children included.</p>
+</section>
+
+<section id="changes" aria-labelledby="changes-title">
+  <h2 id="changes-title">Changes to this policy</h2>
+  <p>If Rambler starts handling information differently, this page will be updated and the date at the top will change.</p>
+</section>
+
+<section id="contact" aria-labelledby="contact-title">
+  <h2 id="contact-title">Contact</h2>
+  <p>Questions about this policy or your data: <a href="mailto:npat.app.support@gmail.com">npat.app.support@gmail.com</a>.</p>
+</section>
+
+</div>
+</main>
+
+<footer class="wrap foot">
+<div class="stage" aria-hidden="true">
+<svg width="100" height="104" viewBox="0 0 200 208" focusable="false">
+<g class="bird at-rest">
+<g class="cut">
+<ellipse cx="100" cy="76" rx="32" ry="32"/><ellipse cx="100" cy="137" rx="37" ry="51"/><ellipse cx="0" cy="-9" rx="4.5" ry="10" transform="translate(100 49) rotate(-28)"/><ellipse cx="0" cy="-9" rx="4.5" ry="10" transform="translate(100 49) rotate(0)"/><ellipse cx="0" cy="-9" rx="4.5" ry="10" transform="translate(100 49) rotate(28)"/><ellipse cx="0" cy="0" rx="12" ry="32" transform="translate(62 140) rotate(-10)"/><ellipse cx="0" cy="0" rx="12" ry="32" transform="translate(138 140) rotate(10)"/>
+</g>
+<path class="cut-feet" d="M88 186V194 M88 194L81 197 M88 194L88 198 M88 194L95 197 M112 186V194 M112 194L105 197 M112 194L112 198 M112 194L119 197"/>
+<path class="feet" d="M88 186V194 M88 194L81 197 M88 194L88 198 M88 194L95 197 M112 186V194 M112 194L105 197 M112 194L112 198 M112 194L119 197"/>
+<ellipse class="wing part" cx="0" cy="0" rx="12" ry="32" transform="translate(62 140) rotate(-10)"/><ellipse class="wing part" cx="0" cy="0" rx="12" ry="32" transform="translate(138 140) rotate(10)"/>
+<g class="wing part-thin"><ellipse cx="0" cy="-9" rx="4.5" ry="10" transform="translate(100 49) rotate(-28)"/><ellipse cx="0" cy="-9" rx="4.5" ry="10" transform="translate(100 49) rotate(0)"/><ellipse cx="0" cy="-9" rx="4.5" ry="10" transform="translate(100 49) rotate(28)"/></g>
+<g class="outline"><ellipse cx="100" cy="76" rx="32" ry="32"/><ellipse cx="100" cy="137" rx="37" ry="51"/></g>
+<g class="body"><ellipse cx="100" cy="76" rx="32" ry="32"/><ellipse cx="100" cy="137" rx="37" ry="51"/></g>
+<ellipse class="breast" cx="100" cy="148" rx="22" ry="26"/>
+<g class="eye-open"><circle class="ink" cx="88" cy="76" r="6"/><circle class="glint" cx="86.5" cy="74" r="2"/><circle class="ink" cx="112" cy="76" r="6"/><circle class="glint" cx="110.5" cy="74" r="2"/></g><path class="eye-shut" d="M93.64 75.05A6 6 0 0 1 82.36 75.05 M117.64 75.05A6 6 0 0 1 106.36 75.05"/>
+<polygon class="beak" points="95,92 105,92 100,99"/>
+<polygon class="beak" points="92,84 108,84 100,97"/>
+
+</g>
+</svg>
+</div>
+  <div class="foot-grid">
+    <div>
+      <p class="name">Rambler</p>
+      <p>Collect your thoughts.</p>
+    </div>
+    <ul>
+      <li><a href="./">About Rambler</a></li>
+      <li><a href="support.html">Support</a></li>
+      <li><a href="mailto:npat.app.support@gmail.com">npat.app.support@gmail.com</a></li>
+    </ul>
+  </div>
+</footer>
+</body>
+</html>
