@@ -757,4 +757,8 @@ main > section + section { border-top: 1px solid var(--rule); }
 }
 
 .doc .sheet .row h3 { margin: 0; }
+/* A sheet under an h3 (support's three ways to transcribe) titles its rows with h4. */
+.doc .sheet .row h4 { margin: 0; font-family: var(--display); font-weight: 800; font-size: 1.15rem; line-height: 1.25; color: var(--ink); }
+.doc .screen { margin-top: 28px; }
+.doc .sheet + p { margin-top: 20px; }
 .doc ul + p, .doc ol + p { margin-top: 0.9em; }

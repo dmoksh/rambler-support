@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Rambler privacy policy</title>
-<meta name="description" content="What Rambler does with your recordings and memos: what stays on your device and in your iCloud, and what goes to OpenAI or Anthropic when you add your own keys.">
+<meta name="description" content="What Rambler does with your recordings and memos: what stays on your device and in your iCloud, and what goes to OpenAI, ElevenLabs or Anthropic when you add your own keys.">
 <meta name="color-scheme" content="light dark">
 <meta name="theme-color" content="#FAF7F0" media="(prefers-color-scheme: light)">
 <meta name="theme-color" content="#16140F" media="(prefers-color-scheme: dark)">
@@ -41,8 +41,8 @@
 
 <div class="doc-head">
   <h1>Privacy policy</h1>
-  <p class="dated">Effective December 1, 2026</p>
-  <p class="lead">This policy covers Rambler, the voice memo app for iPhone and iPad. In short: your memos stay on your devices and in your own iCloud, and the developer receives none of them. If you add your own OpenAI or Anthropic key, Rambler sends what each service needs to that service, under your own account with it, and nowhere else.</p>
+  <p class="dated">Effective December 7, 2026</p>
+  <p class="lead">This policy covers Rambler, the voice memo app for iPhone and iPad. In short: your memos stay on your devices and in your own iCloud, and the developer receives none of them. If you add your own OpenAI, ElevenLabs or Anthropic key, Rambler sends what each service needs to that service, under your own account with it, and nowhere else.</p>
 </div>
 
 <div class="doc">
@@ -63,8 +63,12 @@
       <div class="what"><p>Only with your own OpenAI key and Whisper chosen: receives the audio of each recording, to transcribe it.</p></div>
     </div>
     <div class="row">
+      <h3>ElevenLabs</h3>
+      <div class="what"><p>Only with your own ElevenLabs key and ElevenLabs chosen: receives the audio of each recording, to transcribe it.</p></div>
+    </div>
+    <div class="row">
       <h3>Anthropic</h3>
-      <div class="what"><p>Only with your own Anthropic key: receives transcripts and memo details as text, to file memos, answer your questions and write your digest.</p></div>
+      <div class="what"><p>Only with your own Anthropic key: receives transcripts, memo details and your About you note as text, to file memos, answer your questions and round up your week.</p></div>
     </div>
   </div>
 </section>
@@ -77,37 +81,46 @@
 
 <section id="stored" aria-labelledby="stored-title">
   <h2 id="stored-title">What Rambler keeps, and where</h2>
-  <p>For each memo, Rambler keeps the recording, its transcript (with who spoke when, if speakers were detected), the title, category and summary, the to-dos with any day and time, where it was recorded (see <a href="#location">Location</a>), the language you chose for it, and a short activity log of the steps the app took with it and any errors.</p>
+  <p>For each memo, Rambler keeps the recording, its transcript (with who spoke when, if speakers were detected), the title, category and summary, the to-dos with any day and time and whether each was added to Reminders (with a link to the reminder) or Calendar, where it was recorded (see <a href="#location">Location</a>), a small waveform drawn from the recording, which service transcribed it, the language you chose for it, and a short activity log of the steps the app took with it and any errors.</p>
   <p>All of this is stored in the app on your device. If your device is signed in to iCloud, it also syncs through your own <strong>private iCloud database</strong> (Apple's CloudKit) to your other devices signed in to the same Apple Account. The developer has no access to your private iCloud database. iCloud is provided by Apple under <a href="https://www.apple.com/legal/privacy/">Apple's privacy policy</a>.</p>
-  <p>Your settings, the last weekly digest, a running total of what your keys have cost, and crash reports stay on the device and do not sync. As with any app, what Rambler stores on the device is included in your device's backups, except the keys (see below).</p>
+  <p>Your settings (the About you note among them), the last round-up of your week, a running total of what your keys have cost, and crash reports stay on the device and do not sync. As with any app, what Rambler stores on the device is included in your device's backups, except the keys (see below).</p>
 </section>
 
 <section id="keys" aria-labelledby="keys-title">
   <h2 id="keys-title">Your API keys</h2>
-  <p>The OpenAI and Anthropic keys you enter are stored in the device's Keychain, available on that device only. They are not synced through iCloud Keychain and are not carried to another device by a backup or a transfer. Rambler sends each key only to the company it belongs to, with your requests and when you tap Check key.</p>
-  <p>Clearing a key's field in Settings deletes it. If you remove the app, iOS may keep its Keychain items; Rambler deletes any leftover keys the first time a fresh installation opens.</p>
+  <p>The OpenAI, ElevenLabs and Anthropic keys you enter are stored in the device's Keychain, available on that device only. They are not synced through iCloud Keychain and are not carried to another device by a backup or a transfer. Rambler sends each key only to the company it belongs to, with your requests and when you tap Check key. Check key asks OpenAI and Anthropic for their list of models, and ElevenLabs for your account's details; Rambler keeps nothing from the answers.</p>
+  <p>Tapping a key in Settings and then Remove deletes it. If you remove the app, iOS may keep its Keychain items; Rambler deletes any leftover keys the first time a fresh installation opens.</p>
 </section>
 
 <section id="transcription" aria-labelledby="transcription-title">
   <h2 id="transcription-title">Transcription</h2>
   <h3>On your device</h3>
-  <p>Without an OpenAI key, or when you choose to transcribe on the device, Rambler uses Apple's on-device speech recognition. Your recording is not sent anywhere for this. The first time a language is used, iOS may download that language's speech model from Apple; no recording is sent to do so.</p>
+  <p>Rambler uses Apple's on-device speech recognition when you choose to transcribe on the device, when the service you chose has no key on that device, and when a request to that service fails or can't be completed. Your recording is not sent anywhere for this. The first time a language is used, iOS may download that language's speech model from Apple; no recording is sent to do so.</p>
   <h3>With your OpenAI key (Whisper)</h3>
   <p>When you have added your own OpenAI key and Whisper is the chosen engine, Rambler uploads the audio of each recording to OpenAI's transcription service, with the name of the transcription model and, if you picked one, the language. OpenAI returns the text, and with Detect speakers on, the text divided by speaker; Rambler stores the result with the memo. The upload is made under your OpenAI account, and what OpenAI does with it is governed by OpenAI's terms and policies:</p>
   <ul>
     <li><a href="https://openai.com/policies/privacy-policy/">OpenAI privacy policy</a></li>
     <li><a href="https://openai.com/policies/services-agreement/">OpenAI services agreement</a></li>
   </ul>
+  <h3>With your ElevenLabs key</h3>
+  <p>When you have added your own ElevenLabs key and ElevenLabs is the chosen engine, Rambler uploads the audio of each recording to ElevenLabs' speech-to-text service, with the name of the model, settings for the form of the reply (among them whether to tell speakers apart) and, if you picked one, the language. ElevenLabs returns the text, and with Detect speakers on, the text divided by speaker; Rambler stores the result with the memo. The upload is made under your ElevenLabs account, and what ElevenLabs does with it is governed by ElevenLabs' terms and policies:</p>
+  <ul>
+    <li><a href="https://elevenlabs.io/privacy-policy">ElevenLabs privacy policy</a></li>
+    <li><a href="https://elevenlabs.io/terms-of-use">ElevenLabs terms of service</a></li>
+  </ul>
+  <h3>One service per recording</h3>
+  <p>Rambler sends a recording only to the transcription service chosen for it: on the device that recorded it, the one chosen when the recording started; if you retry it on another device, the one chosen in that device's Settings. If that service has no key on the device, or its request fails, the recording is transcribed on the device, never by the other service. It goes to the other service only if you choose Transcribe again with that service on the memo.</p>
 </section>
 
 <section id="claude" aria-labelledby="claude-title">
   <h2 id="claude-title">Organizing with Claude</h2>
   <p>When you have added your own Anthropic key, Rambler sends text, never audio, to Anthropic's Claude service in three cases:</p>
   <ul>
-    <li><strong>Filing a memo</strong> (automatically after transcription while Organize automatically is on, or when you choose File it): the transcript, labelled by speaker when there was more than one; the date and time it was recorded and your time zone; and the name of the place it was recorded, if one was noted. Claude returns the title, category, summary and to-dos.</li>
-    <li><strong>The weekly digest</strong> (when you ask for it): for each memo from the last seven days, its category, title, date and time, summary (or, for a memo without one, the first 200 characters of its transcript) and open to-dos.</li>
-    <li><strong>A question in Search</strong> (when you ask one and press Search): your question; today's date, time and time zone; an index of up to 400 of your memos, each with its date and time, length, category, title, summary and open to-dos; and the transcripts of some of them, whole or in excerpts, up to about 60,000 characters in all.</li>
+    <li><strong>Filing a memo</strong> (automatically after transcription while Organize automatically is on, or when you choose File it): the transcript, labelled by speaker when there was more than one; the date and time it was recorded and your time zone; the name of the place it was recorded, if one was noted; and your About you note, if you have written one. Claude returns the title, category, summary and to-dos.</li>
+    <li><strong>Your week</strong> (the weekly digest, when you ask for it): today's date, time and time zone; the seven days it covers; the name of your usual place, if there is one: the place where at least half of your memos from the last 90 days that note a place were recorded, counted only when there are at least five such memos and no other place ties with it; your About you note, if you have written one; the dates, titles and summaries of up to 150 memos from the four weeks before; and, for up to 400 memos of the week, each one's date and time, length, the name of the place it was recorded and whether that was away from your usual place, title, summary, and open and done to-dos; and the transcripts of as many of them as fit, labelled by speaker when there was more than one, whole or in excerpts, up to about 60,000 characters in all. Claude returns a headline, an opening, sections, a list of to-dos still open and a closing line, which Rambler keeps on the device.</li>
+    <li><strong>A question in Search</strong> (when you ask one and press Search or tap Ask Claude): your question; today's date, time and time zone; your About you note, if you have written one; an index of up to 400 of your memos, each with its date and time, length, category, title, summary and open to-dos; and the transcripts of some of them, whole or in excerpts, up to about 60,000 characters in all.</li>
   </ul>
+  <p><strong>About you.</strong> In Settings, under About you, you can write a note about yourself, such as your work and the words you use, for Claude to read. It is optional. It is kept on the device you write it on, with the app's settings: it does not sync, and it is included in that device's backups. When you have written one, up to its first 2,000 characters are sent to Anthropic with each of the three kinds of request above. Clearing the field removes it.</p>
   <p>Coordinates are never sent to Anthropic. These requests are made under your Anthropic account, and what Anthropic does with them is governed by Anthropic's terms and policies:</p>
   <ul>
     <li><a href="https://www.anthropic.com/legal/privacy">Anthropic privacy policy</a></li>
@@ -145,10 +158,10 @@
   <h2 id="deleting-title">Deleting your data</h2>
   <ul>
     <li><strong>A memo:</strong> swipe left on it, or open it and choose More, then Delete memo. It is deleted from the device and, if iCloud sync is on, from your private iCloud database and your other devices. Reminders and calendar events made from it stay until you delete them in those apps.</li>
-    <li><strong>Your keys:</strong> clear the key's field in Settings.</li>
+    <li><strong>Your keys:</strong> in Settings, tap the key, then Remove.</li>
     <li><strong>Crash reports:</strong> Settings, Diagnostics, Delete reports.</li>
     <li><strong>Everything on a device:</strong> removing the app deletes what it stored on that device. It does not delete memos from iCloud, which remain for your other devices; to remove them from iCloud, delete them in the app first while iCloud sync is on.</li>
-    <li><strong>Data sent to OpenAI or Anthropic:</strong> this is held under your own account with them, according to their policies linked above.</li>
+    <li><strong>Data sent to OpenAI, ElevenLabs or Anthropic:</strong> this is held under your own account with them, according to their policies linked above.</li>
   </ul>
 </section>
 

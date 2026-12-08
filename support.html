@@ -50,6 +50,10 @@
     <ul>
       <li><a href="#start">Getting started</a></li>
       <li><a href="#keys">Keys and what they cost</a></li>
+      <li><a href="#setup">Setting up a key</a></li>
+      <li><a href="#whisper-key">A Whisper key, for transcription</a></li>
+      <li><a href="#elevenlabs-key">An ElevenLabs key, for transcription</a></li>
+      <li><a href="#claude-key">A Claude key, for organizing</a></li>
       <li><a href="#data">Your memos and sync</a></li>
       <li><a href="#transcribing">Stuck on Transcribing</a></li>
       <li><a href="#not-filed">Not filed yet</a></li>
@@ -74,37 +78,103 @@
     <li><p><strong>Open Rambler and allow the microphone.</strong> Location is optional: it notes where each memo was made.</p></li>
     <li><p><strong>Tap the yellow key on the Record tab and talk.</strong> Tap it again to save. The memo appears under the key, then in Memos.</p></li>
     <li><p><strong>Read it back.</strong> With nothing set up, Rambler transcribes on your iPhone or iPad. The first time you use a language, iOS may download it.</p></li>
-    <li><p><strong>Add keys when you want more.</strong> Open Settings with the gear at the top of the Record screen. A Whisper key makes transcripts more accurate; a Claude key gives every memo a title, a summary and its to-dos.</p></li>
+    <li><p><strong>Add keys when you want more.</strong> Open Settings with the gear at the top of the Record screen. For transcription, a Whisper key (OpenAI) or an ElevenLabs key has your recordings transcribed in the cloud, with speakers told apart. For organizing, a Claude key gives every memo a title, a summary and its to-dos. <a href="#keys">How to set up a key</a></p></li>
   </ol>
 </section>
 
 <section id="keys" aria-labelledby="keys-title">
-  <h2 id="keys-title">Keys and what they cost</h2>
+  <h2 id="keys-title">Keys: what they add and how to set them up</h2>
 
   <h3>Do I need the keys?</h3>
-  <p>No. Rambler records, transcribes and searches with nothing set up, free. The keys add things: a <strong>Whisper key</strong> (from OpenAI) gives more accurate transcripts and tells speakers apart. A <strong>Claude key</strong> (from Anthropic) titles and files each memo, finds its to-dos, answers questions in Search and writes the weekly digest. Without a Claude key, a memo is named after its first words.</p>
+  <p>No. Rambler records, transcribes and searches with nothing set up, free. Keys add two separate things:</p>
+  <ul>
+    <li><strong>For transcription: a Whisper key (from OpenAI) or an ElevenLabs key.</strong> Either one has your recordings transcribed in the cloud, with speakers told apart. You only need one of the two.</li>
+    <li><strong>For organizing: a Claude key (from Anthropic).</strong> Claude reads each transcript and gives the memo a title, a summary and its to-dos. It also answers questions in Search and rounds up your week. Without it, a memo is named after its first words.</li>
+  </ul>
+  <p>The two don't depend on each other: add one, or both. Keys are kept on each device, so add them on every iPhone or iPad you record with.</p>
+
+  <h3 id="compare">Three ways to transcribe</h3>
+  <div class="sheet">
+    <div class="row">
+      <h4>On this iPhone or iPad</h4>
+      <div class="what"><p>Free, and works offline. Doesn't tell speakers apart.</p></div>
+      <p class="who">Your recording stays on your device and in your own iCloud.</p>
+    </div>
+    <div class="row">
+      <h4>Whisper</h4>
+      <div class="what"><p>Needs a Whisper key. Tells speakers apart. About 6¢ per 10 minutes with <strong>Detect speakers</strong> on, 3¢ to 6¢ with it off.</p></div>
+      <p class="who">Your recording goes to <strong>OpenAI</strong>.</p>
+    </div>
+    <div class="row">
+      <h4>ElevenLabs</h4>
+      <div class="what"><p>Needs an ElevenLabs key. Tells speakers apart. About 3¢ per 10 minutes.</p></div>
+      <p class="who">Your recording goes to <strong>ElevenLabs</strong>.</p>
+    </div>
+  </div>
+  <p>Only one of them transcribes a recording: the one ticked in Settings under <strong>Transcribe with</strong>. If its key isn't on this device, or its request fails, the recording is transcribed on the device, never by the other service.</p>
+  <figure class="screen">
+    <picture>
+      <source srcset="images/settings-keys-dark.webp" media="(prefers-color-scheme: dark)">
+      <img src="images/settings-keys-light.webp" width="599" height="1304" loading="lazy" alt="Rambler's Settings before any key is added. Under Transcribe with: On this iPhone, Private, free, works offline, ticked; Whisper, Best accuracy, once you add a key below; ElevenLabs, Speakers and long takes, once you add a key below; and Language, Any language. Below them the Whisper key (OpenAI) and ElevenLabs key sections, each with an empty field, No key saved and Check key.">
+    </picture>
+    <figcaption>Settings before any key. The Claude key section is further down.</figcaption>
+  </figure>
 
   <h3>What do they cost?</h3>
-  <p>Rambler itself is free, with no account and no subscription. A key is your own account with OpenAI or Anthropic, and you pay them directly for what you use. Rambler takes nothing. Settings shows the current price of Whisper per 10 minutes of audio, for the model that will really be used. For Claude, the model you pick in Settings sets the cost. Both companies show your usage in their consoles.</p>
+  <p>Rambler itself is free, with no account and no subscription. A key is your own account with OpenAI, ElevenLabs or Anthropic: you pay them for what you use, and Rambler takes nothing. Settings shows what each transcription service costs per 10 minutes. Each company's site shows your usage and lets you set a monthly limit.</p>
 
-  <h3>How do I get a Whisper (OpenAI) key?</h3>
+  <h3 id="setup">Setting up a key</h3>
+  <p>It goes the same way for all three:</p>
   <ol>
-    <li>Go to platform.openai.com and sign in, or create an account. This is OpenAI's developer platform; a ChatGPT subscription doesn't include it.</li>
-    <li>Under Billing, add a payment method or buy some credit.</li>
-    <li>Open API keys, choose Create new secret key, and copy the key. OpenAI shows it only once.</li>
-    <li>In Rambler, open Settings, paste the key under <strong>Whisper key (OpenAI)</strong> and tap <strong>Check key</strong>.</li>
+    <li><strong>Make an account with the company and add credit.</strong> OpenAI and Anthropic are paid in advance, $5 at the least. ElevenLabs has a free plan to start on.</li>
+    <li><strong>Create a key on its site and copy it.</strong> Name it Rambler. The site shows the key in full only once.</li>
+    <li><strong>Paste it into Rambler.</strong> On the Record tab, tap the gear to open Settings. Tap the empty field under that key's heading, paste and tap <strong>Save</strong>. The field turns into asterisks and says <strong>Key saved</strong>.</li>
+    <li><strong>Tap Check key.</strong> <strong>Key works</strong> means the company accepted the key. It doesn't tell you there's credit on the account.</li>
+    <li><strong>Try it.</strong> Record a few seconds. At the bottom of the memo, <strong>Activity</strong> says who transcribed it, and with a Claude key the memo gets its title, summary and to-dos.</li>
   </ol>
+  <p>What's particular to each company is below.</p>
 
-  <h3>How do I get a Claude (Anthropic) key?</h3>
+  <h3 id="whisper-key">A Whisper key (OpenAI), for transcription</h3>
   <ol>
-    <li>Go to platform.claude.com, the Claude Console, and sign in or create an account. A Claude.ai subscription doesn't include it.</li>
-    <li>Under Billing, buy some credit.</li>
-    <li>Open API keys, choose Create key, and copy the key.</li>
-    <li>In Rambler, open Settings, paste the key under <strong>Claude key (Anthropic)</strong> and tap <strong>Check key</strong>.</li>
+    <li><strong>Account.</strong> Sign up at <a href="https://platform.openai.com/">platform.openai.com</a>. It's billed separately from ChatGPT, and ChatGPT Plus doesn't include it.</li>
+    <li><strong>Credit.</strong> In settings, open <strong>Billing</strong> and choose <strong>Add payment details</strong>. The smallest purchase is $5, and the models Rambler uses don't run on a free account. <strong>Auto-reload</strong> is on unless you switch it off. For a cap, open <strong>Limits</strong> under <strong>Organization</strong> and set a <strong>Monthly spend limit</strong>.</li>
+    <li><strong>Key.</strong> On the <a href="https://platform.openai.com/api-keys">API keys</a> page, choose <strong>Create new secret key</strong>. Leave its permissions at <strong>All</strong>, or choose <strong>Restricted</strong> and allow <strong>Model capabilities</strong> (so it can make requests) and <strong>List models</strong> (Read, for Check key). The key begins <code>sk-</code>.</li>
   </ol>
+  <p><strong>In Rambler</strong>, paste it under <strong>Whisper key (OpenAI)</strong>. Saving it ticks <strong>Whisper</strong> under <strong>Transcribe with</strong>. With <strong>Detect speakers</strong> on, recordings go to OpenAI's speaker model. With it off, the <strong>Model</strong> under the key is used.</p>
+  <p><strong>If it doesn't work:</strong></p>
+  <ul>
+    <li><strong>Check key shows “Incorrect API key provided”.</strong> Part of the key is missing. Copy it again, tap the asterisks, paste and tap <strong>Save</strong>.</li>
+    <li><strong>The memo says “Whisper failed, transcribed on-device instead”,</strong> with OpenAI's reason. If it's about credit or a limit, add credit or raise the limit. If it's about permissions, allow <strong>Model capabilities</strong>. Then open the memo, tap <strong>More</strong> and choose <strong>Transcribe again with Whisper</strong>.</li>
+  </ul>
+
+  <h3 id="elevenlabs-key">An ElevenLabs key, for transcription</h3>
+  <ol>
+    <li><strong>Account.</strong> At <a href="https://elevenlabs.io/app/sign-up">elevenlabs.io</a>, choose <strong>Get started free</strong>. The free plan includes a few hours of Speech to Text a month, enough to try it.</li>
+    <li><strong>Credit, when you need more.</strong> Take a paid plan, or pay as you go with <strong>Top Up</strong> under <strong>Developers</strong> ($5 at the least). ElevenLabs charges $0.20 an hour of audio, silence included. You can set a monthly spend cap in the Top Up settings.</li>
+    <li><strong>Key.</strong> Click <strong>Developers</strong>, then the <strong>API Keys</strong> tab, then <strong>Create Key</strong>. <strong>Restrict Key</strong> is on to begin with, so set <strong>Speech to Text</strong> to <strong>Access</strong>. That is all Rambler needs. The key begins <code>sk_</code>.</li>
+  </ol>
+  <p><strong>In Rambler</strong>, paste it under <strong>ElevenLabs key</strong>. Saving it ticks <strong>ElevenLabs</strong> under <strong>Transcribe with</strong>. For a key limited to Speech to Text, Check key says “ElevenLabs knows this key. It can't read your account, so it can't be fully checked here; it will still transcribe if speech to text is allowed.” That is normal, not an error.</p>
+  <p><strong>If it doesn't work:</strong></p>
+  <ul>
+    <li><strong>The memo says “ElevenLabs failed, transcribed on-device instead”,</strong> with ElevenLabs' reason. If it's about permissions, edit the key on ElevenLabs' site and set <strong>Speech to Text</strong> to Access. If it's about credits or quota, top up. Then open the memo, tap <strong>More</strong> and choose <strong>Transcribe again with ElevenLabs</strong>.</li>
+    <li><strong>The reason says “Unusual activity detected”.</strong> ElevenLabs sometimes blocks the free plan on a VPN or a mobile network. It says paid plans don't get this.</li>
+  </ul>
+
+  <h3 id="claude-key">A Claude key (Anthropic), for organizing</h3>
+  <ol>
+    <li><strong>Account.</strong> Sign up at <a href="https://platform.claude.com/">platform.claude.com</a>, the Claude Console. It's billed separately from a Claude.ai subscription.</li>
+    <li><strong>Credit.</strong> On the <a href="https://platform.claude.com/spending/billing">Billing</a> page, click <strong>Buy credits</strong>. There's no free credit, and the smallest purchase is $5. For a cap, open <a href="https://platform.claude.com/spending/spend-limits">Spend limits</a> and set a <strong>Monthly spend limit</strong>.</li>
+    <li><strong>Key.</strong> On the <a href="https://platform.claude.com/keys/api-keys">API keys</a> page, click <strong>Create key</strong>. For <strong>Expires</strong>, choose <strong>Never</strong>. For <strong>Scope</strong>, choose one workspace, not <strong>Organization</strong>. The key begins <code>sk-ant-</code>.</li>
+  </ol>
+  <p><strong>In Rambler</strong>, paste it under <strong>Claude key (Anthropic)</strong>. Then pick a <strong>Model</strong>: <strong>Claude Opus 5.5 (best)</strong>, or <strong>Claude Haiku 5.5 (budget)</strong>, which costs far less. With <strong>Organize automatically</strong> on, every memo is filed as soon as it's transcribed. Under <strong>About you</strong> you can tell Claude about your work and the words you use.</p>
+  <p><strong>If it doesn't work:</strong></p>
+  <ul>
+    <li><strong>The memo says “Not filed yet”.</strong> Tap <strong>Check key</strong>. If it says Key works, the account has most likely run out of credit or reached its limit. Then open the memo, tap <strong>More</strong> and choose <strong>File it</strong>. See <a href="#not-filed">Not filed yet</a>.</li>
+    <li><strong>A key that worked stops working.</strong> It may have expired or been disabled in the Console. Create a new one.</li>
+  </ul>
 
   <h3>Where is my key kept?</h3>
-  <p>In the Keychain of the device you typed it into, and nowhere else. It isn't synced to your other devices, so add it on your iPad as well as your iPhone if you want it there. Rambler sends a key only to the company it belongs to. To remove one, clear its field in Settings.</p>
+  <p>In the Keychain of the device you typed it into, and nowhere else. It isn't synced, so a memo that says “Transcribed on-device (no … API key set)” was recorded on a device without the key. Rambler sends a key only to the company it belongs to. To replace a key, tap the asterisks in Settings, paste the new one and tap <strong>Save</strong>. To remove it, tap the asterisks, then <strong>Remove</strong>. To stop a key working everywhere, delete it on the company's site.</p>
 </section>
 
 <section id="data" aria-labelledby="data-title">
@@ -117,10 +187,10 @@
 
 <section id="transcribing" aria-labelledby="transcribing-title">
   <h2 id="transcribing-title">A memo says “Transcribing” for a long time</h2>
-  <p>With Whisper, the recording is sent to OpenAI in the background, so it carries on even if you leave the app. A few things make it wait:</p>
+  <p>With Whisper or ElevenLabs, the recording is sent to OpenAI or ElevenLabs in the background, so it carries on even if you leave the app. A few things make it wait:</p>
   <ul>
     <li><strong>You're offline.</strong> It waits for a connection, for up to a week, and goes as soon as there is one.</li>
-    <li><strong>The recording is long.</strong> Telling speakers apart in a long conversation can take OpenAI several minutes.</li>
+    <li><strong>The recording is long.</strong> With Whisper, telling speakers apart in a long conversation can take OpenAI several minutes.</li>
     <li><strong>The request has stalled.</strong> While you're online, Rambler gives up on an answer that's overdue, tries once more, and then transcribes on the device instead.</li>
   </ul>
   <p>You don't have to wait for that: after a couple of minutes, <strong>Retry transcription</strong> appears on the memo. If a memo says <strong>Couldn't transcribe</strong>, open it and tap <strong>Try again</strong>; the Activity at the bottom of the memo says what went wrong.</p>
@@ -130,7 +200,7 @@
   <h2 id="not-filed-title">“Not filed yet” and “File it again”</h2>
   <p><strong>Not filed yet</strong> means the memo was transcribed but Claude couldn't file it: you were offline, the key was wrong, or the account had run out of credit. The recording and the transcript are safe. Open the memo, tap the <strong>More</strong> button (the three dots) and choose <strong>File it</strong>.</p>
   <p><strong>File it again</strong> asks Claude to title and file a memo afresh, for instance after you've changed the Claude model. To-dos that come back worded the same keep their ticks and their place in Reminders. If <strong>Organize automatically</strong> is off in Settings, memos wait for you to choose File it.</p>
-  <p>A memo transcribed on the device can be sent to Whisper later: <strong>More</strong>, then <strong>Transcribe again with Whisper</strong>, once you have a Whisper key.</p>
+  <p>A memo transcribed on the device can be sent to Whisper later: <strong>More</strong>, then <strong>Transcribe again with Whisper</strong>, once you have a Whisper key. With an ElevenLabs key, <strong>More</strong> also has <strong>Transcribe again with ElevenLabs</strong>, for any memo.</p>
 </section>
 
 <section id="long" aria-labelledby="long-title">
@@ -147,12 +217,12 @@
 
 <section id="speakers" aria-labelledby="speakers-title">
   <h2 id="speakers-title">Speakers</h2>
-  <p>With a Whisper key, <strong>Detect speakers</strong> is on in Settings unless you turn it off. A recording with more than one voice is then written out by speaker: Speaker A, Speaker B, and so on. They're letters, not names. Transcription on the device doesn't tell speakers apart. A long conversation is folded behind <strong>Show more</strong>.</p>
+  <p>With a Whisper key or an ElevenLabs key, <strong>Detect speakers</strong> is on unless you turn it off. It's in Settings under <strong>Transcribe with</strong>, one switch for whichever of the two transcribes. A recording with more than one voice is then written out by speaker: Speaker A, Speaker B, and so on. They're letters, not names. Transcription on the device doesn't tell speakers apart. A long conversation is folded behind <strong>Show more</strong>.</p>
 </section>
 
 <section id="language" aria-labelledby="language-title">
   <h2 id="language-title">Changing the language</h2>
-  <p>In Settings, under <strong>Transcribe with</strong>, tap <strong>Language</strong>. <strong>Any language</strong> lets Whisper work out the language by itself; on the device it uses your iPhone's language, so pick the one you'll speak if it's different. A language for on-device transcription is downloaded the first time it's used.</p>
+  <p>In Settings, under <strong>Transcribe with</strong>, tap <strong>Language</strong>. <strong>Any language</strong> lets Whisper or ElevenLabs work out the language by itself; on the device it uses your iPhone's language, so pick the one you'll speak if it's different. A language for on-device transcription is downloaded the first time it's used.</p>
   <p>To change it just for now, tap the line under the record key (it reads something like “On this iPhone · Any language”). That choice lasts until you leave the app; Settings holds the default, which Siri and the Action button use.</p>
 </section>
 
@@ -194,7 +264,7 @@
   <h2 id="delete-title">Deleting things</h2>
   <ul>
     <li><strong>A memo:</strong> swipe left on it in Memos, or open it and choose <strong>More</strong>, then <strong>Delete memo</strong>. It goes from all your devices and from iCloud. Reminders and calendar events made from it stay until you delete them there.</li>
-    <li><strong>A key:</strong> clear its field in Settings.</li>
+    <li><strong>A key:</strong> in Settings, tap the key, then <strong>Remove</strong>.</li>
     <li><strong>Crash reports:</strong> Settings, Diagnostics, <strong>Delete reports</strong>.</li>
     <li><strong>Everything on one device:</strong> remove the app. Your memos stay in iCloud for your other devices; delete them in the app first if you want them gone everywhere.</li>
   </ul>
